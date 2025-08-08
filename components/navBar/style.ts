@@ -37,7 +37,7 @@ export const Image = styled.img`
 
 export const NavItem = styled.p`
     color: #fff;
-    font-size: 20px;
+    font-size: 15px;
     font-family: "Almendra SC", sans-serif;
     transition: color 0.3s ease, transform 0.3s ease;
     &:hover {
@@ -50,8 +50,8 @@ export const NavItem = styled.p`
 
 export const TogleBtn = styled.button`
     position: absolute;
-    top: 20px;      /* ajustável: define a altura do botão dentro da sidebar */
-    right: -30px;   /* NEGATIVO: para o botão "sair" da sidebar e ficar sobre a borda */
+    top: 20px;
+    right: -30px;
     background-color: #fff;
     cursor: pointer;
     padding: 10px;
